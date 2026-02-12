@@ -382,7 +382,7 @@ def main():
 
     # Creo 100 prenotazioni casuali e popolo il DataFrame
     n_prenotazioni = 100 
-    #LOGICA riempimento random DATAFRAME:
+    #LOGICA riempimento random di df=pd.DataFrame(DATA):
     for _ in range(n_prenotazioni):
         cliente = np.random.choice(clienti)
         destinazione = np.random.choice(DESTINAZIONI)
