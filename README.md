@@ -34,9 +34,6 @@ Di seguito sono riportate le visualizzazioni generate dal programma:
 ### Incasso per Destinazione (Barre)
 ![Incasso per Destinazione](images/destination_revenues_barplot.png)
 
-### Andamento Vendite Mensile (Linea)
-![Andamento Vendite Mensile](images/monthly_revenue.png)
-
 ### Quote per Destinazione (Torta)
 ![Quote per Destinazione](images/pie_chart_destinations.png)
 
