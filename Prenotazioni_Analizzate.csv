@@ -1,0 +1,101 @@
+﻿,Cliente,Destinazione,Categoria,Prezzo,Giorno_Partenza,Durata,Incasso
+0,Marco,Sydney,Oceania,1600.0,2025-05-31,6,1440.0
+1,Paolo,Los Angeles,America,1300.0,2025-04-30,13,1300.0
+2,Paolo,Praga,Europa,300.0,2025-03-31,13,300.0
+3,Giulia,Parigi,Europa,420.0,2025-09-30,12,378.0
+4,Paolo,Amsterdam,Europa,480.0,2025-12-31,14,480.0
+5,Giulia,Seoul,Asia,1250.0,2025-11-30,6,1125.0
+6,Anna,Praga,Europa,300.0,2025-01-31,3,300.0
+7,Marco,Sydney,Oceania,1600.0,2025-03-31,11,1440.0
+8,Luca,Tokyo,Asia,1500.0,2025-01-31,7,1500.0
+9,Luca,Bangkok,Asia,900.0,2025-08-31,14,900.0
+10,Luca,Tokyo,Asia,1500.0,2025-01-31,6,1500.0
+11,Marco,Sydney,Oceania,1600.0,2025-07-31,14,1440.0
+12,Anna,Londra,Europa,450.0,2025-05-31,3,450.0
+13,Marco,Toronto,America,1000.0,2025-01-31,13,900.0
+14,Anna,Parigi,Europa,420.0,2025-06-30,14,420.0
+15,Paolo,Roma,Europa,350.0,2025-03-31,3,350.0
+16,Anna,Melbourne,Oceania,1550.0,2025-10-31,14,1550.0
+17,Giulia,Singapore,Asia,1300.0,2025-11-30,10,1170.0
+18,Marco,Amsterdam,Europa,480.0,2025-05-31,10,432.0
+19,Giulia,Parigi,Europa,420.0,2025-06-30,8,378.0
+20,Luca,Miami,America,1150.0,2025-09-30,3,1150.0
+21,Giulia,Amsterdam,Europa,480.0,2025-04-30,5,432.0
+22,Giulia,Berlino,Europa,380.0,2025-10-31,5,342.0
+23,Luca,Il Cairo,Africa,450.0,2025-07-31,6,450.0
+24,Giulia,Tokyo,Asia,1500.0,2025-08-31,3,1350.0
+25,Anna,Vienna,Europa,390.0,2025-11-30,3,390.0
+26,Giulia,Marrakech,Africa,500.0,2025-10-31,9,450.0
+27,Luca,Praga,Europa,300.0,2025-10-31,14,300.0
+28,Marco,Sydney,Oceania,1600.0,2025-01-31,14,1440.0
+29,Anna,Roma,Europa,350.0,2025-05-31,14,350.0
+30,Paolo,Tokyo,Asia,1500.0,2025-03-31,11,1500.0
+31,Luca,Miami,America,1150.0,2025-04-30,5,1150.0
+32,Marco,Sydney,Oceania,1600.0,2025-01-31,13,1440.0
+33,Giulia,Amsterdam,Europa,480.0,2025-04-30,10,432.0
+34,Luca,Miami,America,1150.0,2025-03-31,11,1150.0
+35,Marco,Marrakech,Africa,500.0,2025-02-28,4,450.0
+36,Luca,Miami,America,1150.0,2025-04-30,11,1150.0
+37,Marco,Berlino,Europa,380.0,2025-05-31,3,342.0
+38,Giulia,Vienna,Europa,390.0,2025-03-31,9,351.0
+39,Marco,Roma,Europa,350.0,2025-11-30,14,315.0
+40,Luca,New York,America,1200.0,2025-06-30,8,1200.0
+41,Paolo,Il Cairo,Africa,450.0,2025-08-31,8,450.0
+42,Luca,Parigi,Europa,420.0,2025-01-31,7,420.0
+43,Giulia,Los Angeles,America,1300.0,2025-05-31,3,1170.0
+44,Giulia,Miami,America,1150.0,2025-04-30,5,1035.0
+45,Luca,Toronto,America,1000.0,2025-12-31,3,1000.0
+46,Giulia,New York,America,1200.0,2025-06-30,7,1080.0
+47,Luca,Tokyo,Asia,1500.0,2025-08-31,7,1500.0
+48,Paolo,Toronto,America,1000.0,2025-03-31,7,1000.0
+49,Giulia,Roma,Europa,350.0,2025-05-31,6,315.0
+50,Marco,Londra,Europa,450.0,2025-09-30,4,405.0
+51,Anna,Londra,Europa,450.0,2025-08-31,10,450.0
+52,Anna,Los Angeles,America,1300.0,2025-07-31,8,1300.0
+53,Anna,Bangkok,Asia,900.0,2025-10-31,4,900.0
+54,Marco,Vienna,Europa,390.0,2025-09-30,3,351.0
+55,Luca,Miami,America,1150.0,2025-10-31,9,1150.0
+56,Anna,Londra,Europa,450.0,2025-09-30,4,450.0
+57,Paolo,Praga,Europa,300.0,2025-04-30,11,300.0
+58,Paolo,Sydney,Oceania,1600.0,2025-08-31,3,1600.0
+59,Giulia,Il Cairo,Africa,450.0,2025-12-31,9,405.0
+60,Anna,Parigi,Europa,420.0,2025-06-30,9,420.0
+61,Luca,Toronto,America,1000.0,2025-10-31,6,1000.0
+62,Luca,Madrid,Europa,360.0,2025-08-31,3,360.0
+63,Paolo,Seoul,Asia,1250.0,2025-05-31,14,1250.0
+64,Giulia,Amsterdam,Europa,480.0,2025-03-31,6,432.0
+65,Giulia,Miami,America,1150.0,2025-12-31,4,1035.0
+66,Anna,Il Cairo,Africa,450.0,2025-08-31,3,450.0
+67,Luca,Madrid,Europa,360.0,2025-05-31,12,360.0
+68,Marco,Seoul,Asia,1250.0,2025-01-31,7,1125.0
+69,Anna,Roma,Europa,350.0,2025-06-30,4,350.0
+70,Marco,Vienna,Europa,390.0,2025-01-31,7,351.0
+71,Paolo,Praga,Europa,300.0,2025-06-30,7,300.0
+72,Paolo,Londra,Europa,450.0,2025-10-31,14,450.0
+73,Luca,Madrid,Europa,360.0,2025-09-30,8,360.0
+74,Paolo,New York,America,1200.0,2025-05-31,14,1200.0
+75,Marco,New York,America,1200.0,2025-05-31,6,1080.0
+76,Giulia,Miami,America,1150.0,2025-10-31,12,1035.0
+77,Paolo,Praga,Europa,300.0,2025-01-31,6,300.0
+78,Paolo,Bangkok,Asia,900.0,2025-05-31,8,900.0
+79,Giulia,Parigi,Europa,420.0,2025-10-31,6,378.0
+80,Anna,Il Cairo,Africa,450.0,2025-01-31,12,450.0
+81,Paolo,Dubai,Medio Oriente,1100.0,2025-08-31,6,1100.0
+82,Anna,Toronto,America,1000.0,2025-11-30,14,1000.0
+83,Giulia,Seoul,Asia,1250.0,2025-03-31,4,1125.0
+84,Giulia,Roma,Europa,350.0,2025-03-31,3,315.0
+85,Luca,Madrid,Europa,360.0,2025-03-31,14,360.0
+86,Marco,Roma,Europa,350.0,2025-10-31,10,315.0
+87,Luca,Seoul,Asia,1250.0,2025-02-28,14,1250.0
+88,Paolo,Il Cairo,Africa,450.0,2025-03-31,4,450.0
+89,Marco,Vienna,Europa,390.0,2025-10-31,12,351.0
+90,Anna,Parigi,Europa,420.0,2025-09-30,5,420.0
+91,Giulia,Melbourne,Oceania,1550.0,2025-11-30,4,1395.0
+92,Paolo,Berlino,Europa,380.0,2025-05-31,11,380.0
+93,Paolo,Berlino,Europa,380.0,2025-05-31,12,380.0
+94,Marco,Londra,Europa,450.0,2025-03-31,3,405.0
+95,Giulia,Marrakech,Africa,500.0,2025-07-31,3,450.0
+96,Paolo,Seoul,Asia,1250.0,2025-07-31,3,1250.0
+97,Paolo,Londra,Europa,450.0,2025-01-31,11,450.0
+98,Marco,Sydney,Oceania,1600.0,2025-06-30,11,1440.0
+99,Paolo,Il Cairo,Africa,450.0,2025-04-30,3,450.0

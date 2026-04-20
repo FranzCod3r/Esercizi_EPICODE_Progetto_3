@@ -44,9 +44,9 @@ DB_PREZZI_DESTINAZIONI = {
 DESTINAZIONI = list(DB_PREZZI_DESTINAZIONI.keys())
 
 
-# ---------------------------
-# Fase 1: Modelli OOP
-# ---------------------------
+# -----------------------------------------------
+# Fase 1: Creazione Classi Cliente, Viaggio, Prenotazione
+# -----------------------------------------------
 
 class Cliente:
 
@@ -221,13 +221,14 @@ def plot_incasso_per_destinazione(df: pd.DataFrame):
     '''plot di un dataframe che raggruppa le DESTINAZIONI per incassi totali'''
     incasso_dest = df.groupby("Destinazione")["Incasso"].sum()
     importo = 1500 #filtro per incasso minimo da mostrare
-    filtrato = incasso_dest[incasso_dest >= importo] #filtro per mostrare solo destinazioni con incasso >= importo €
-
+    filtrato = incasso_dest[incasso_dest >= importo].sort_values() #filtro per mostrare solo destinazioni con incasso >= importo €
+    n=len(filtrato)
+    colors =  plt.cm.summer_r(np.linspace(0, 1, n)) #colormap per colorare le barre in modo graduale
     plt.figure(figsize=(12,4), dpi=150)
 
     plt.bar(filtrato.index,   # asse x - index = nomi "Destinazione"
             filtrato.values,  # asse y - valori incasso
-            color="blue",
+            color=colors,
             edgecolor="black",
             width=0.4, #larghezza barre
             alpha=0.7  #trasparenza
@@ -256,7 +257,7 @@ def plot_incassi_menisli(df: pd.DataFrame):
     plt.plot(
         df_monthly.index,  # asse x - index giorni
         df_monthly.values, # asse y - incassi
-        color="red",
+        color="green",
         marker="o",
         linestyle="-",
         label="Vendite"
@@ -270,7 +271,7 @@ def plot_incassi_menisli(df: pd.DataFrame):
     plt.close()
 
 def plot_percentuale_vendite():
-    '''Mostra grafico a torta con % quote di vendita raggruppate per destinazione'''
+    '''Mostra grafico a torta con % quote di incassi raggruppate per destinazione'''
     incasso_dest = df.groupby("Destinazione")["Incasso"].sum()
     
     #Filtro per migliorare la visualizzazione del grafico
@@ -282,7 +283,7 @@ def plot_percentuale_vendite():
     # Raggruppo le destinazioni minori in unica fetta chiamata "Other Destinations"
     if dest_minori > 0:
         dest_maggiori["Other destinations"] = dest_minori
-
+    
     plt.figure(figsize=(8,6), dpi=120)
     plt.pie(
         dest_maggiori.values,   # percentuali vendite
@@ -302,21 +303,22 @@ def plot_percentuale_vendite():
 def plot_incasso_durata_categoria(df: pd.DataFrame):
     """
     Grafico combinato:
-    - Barre: incasso medio per categoria
-    - Linea: durata media per categoria
+    - Barre: incasso medio per continente
+    - Linea: durata media viaggio per continente
     """
     incasso_medio = df.groupby("Categoria")["Incasso"].mean()
     durata_media = df.groupby("Categoria")["Durata"].mean()
 
     categorie = incasso_medio.index
-
+    
+    colors =  plt.cm.summer_r(np.linspace(0, 1, len(incasso_medio))) #colormap per colorare le barre in modo graduale
     fig, ax1 = plt.subplots(figsize=(10, 5), dpi=130)
 
     # --- Barre: incasso medio ---
     ax1.bar(
         categorie,
         incasso_medio.values,
-        color="steelblue",
+        color=colors,
         alpha=0.7,
         label="Incasso medio (€)"
     )
@@ -328,7 +330,7 @@ def plot_incasso_durata_categoria(df: pd.DataFrame):
     ax2.plot(
         categorie,
         durata_media.values,
-        color="darkred",
+        color="red",
         marker="o",
         linewidth=2,
         label="Durata media (giorni)"
@@ -336,7 +338,7 @@ def plot_incasso_durata_categoria(df: pd.DataFrame):
     ax2.set_ylabel("Durata media (giorni)", color="darkred")
     ax2.tick_params(axis="y", labelcolor="darkred")
 
-    plt.title("Incasso Medio e Durata Media per Categoria", fontsize=14)
+    plt.title("Incasso Medio e Durata Media per Continente", fontsize=14)
     plt.xticks(rotation=45)
     plt.tight_layout()
     plt.show()
